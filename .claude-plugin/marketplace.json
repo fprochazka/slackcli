@@ -8,7 +8,7 @@
     {
       "name": "slackcli",
       "description": "Skill for interacting with Slack workspaces using the slackcli CLI",
-      "version": "2.7.1",
+      "version": "2.8.0",
       "author": {
         "name": "Filip Procházka",
         "url": "https://github.com/fprochazka"
