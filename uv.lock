@@ -72,14 +72,14 @@ wheels = [
 
 [[package]]
 name = "cc-blackbox"
-version = "0.14.1"
+version = "0.18.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/66/fd/7c9da7ea441cc1cc8952794cb2f6c86b9ac2e6e79b9fd26ff75e1bfe2bac/cc_blackbox-0.14.1.tar.gz", hash = "sha256:375174a9b52b11135c0db36f46d497257f5077d0dbfb36362f77ad26cad7b27e", size = 203356, upload-time = "2026-11-24T17:31:51.96Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/46/7f4e07b354a315d0b00acfaf63c31bb89ced986935042c344d326afd6600/cc_blackbox-0.18.0.tar.gz", hash = "sha256:5e22f1b47664bf106dc315f59209664418c205ed34d16a73649c158aa69f6a92", size = 225218, upload-time = "2026-12-30T18:24:24.401Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7d/97/3c885c670b566147db43c8241310ce213309c565a45ea3832b55e9cde01c/cc_blackbox-0.14.1-py3-none-any.whl", hash = "sha256:7238692bc60a40e580c9ca2958a3f7f437a671e3842b40c31dcd218ed98549c3", size = 127222, upload-time = "2026-11-24T17:31:50.459Z" },
+    { url = "https://files.pythonhosted.org/packages/53/f1/a771091c198e7191a7ba449cde0048a9aab0fdb264d3a906b5310787fc47/cc_blackbox-0.18.0-py3-none-any.whl", hash = "sha256:dc0a5d86b831bee8d31dc7422bd2b38dcbbcd835e7a450432ae39b5aee3f50d4", size = 140733, upload-time = "2026-12-30T18:24:22.829Z" },
 ]
 
 [[package]]
@@ -93,14 +93,14 @@ wheels = [
 
 [[package]]
 name = "cli-watch-kit"
-version = "0.2.3"
+version = "0.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d9/a1/3db87698f950deed072aacc61348a7b63b4fafe0acfa32589b793fb6ec0c/cli_watch_kit-0.2.3.tar.gz", hash = "sha256:8be2529e96fe2a9c782d0d957b5552600cd9fbc538aef2ae857cfca77d2ac934", size = 136397, upload-time = "2026-11-24T17:49:30.693Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/12/af2fd25139d7170c4387b875bdf1e94c65b8bf00324545b99fda1e6d1b7a/cli_watch_kit-0.4.0.tar.gz", hash = "sha256:39a6c6e5ca0a06c71ea6c5da55d5e9bf50ed79b536bc381a8de33d24551cd178", size = 147932, upload-time = "2026-12-30T21:42:26.081Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/95/04/9292c3ada8908e93e77fd6b00ead6bc87b0e933248d1913ce483bee420eb/cli_watch_kit-0.2.3-py3-none-any.whl", hash = "sha256:a630bd68a86d2d1cd36367e4ee003b8249f24c87224ab188f34071bea1ff840b", size = 80401, upload-time = "2026-11-24T17:49:29.143Z" },
+    { url = "https://files.pythonhosted.org/packages/76/88/9373144eeedf27b46af0f060d020e40271d09f5a3772a33f25bb0f373c47/cli_watch_kit-0.4.0-py3-none-any.whl", hash = "sha256:a934c7e817012f9fbca16a146c4bee090895e30b73982672e968a526f63cc370", size = 85504, upload-time = "2026-12-30T21:42:24.764Z" },
 ]
 
 [package.optional-dependencies]
@@ -502,7 +502,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "certifi", specifier = ">=2024.0.0" },
-    { name = "cli-watch-kit", extras = ["claude-code"], specifier = ">=0.2.3,<0.3" },
+    { name = "cli-watch-kit", extras = ["claude-code"], specifier = ">=0.4,<0.5" },
     { name = "markdown-it-py", specifier = ">=3.0.0" },
     { name = "rich", specifier = ">=14.3.2" },
     { name = "slack-sdk", specifier = ">=3.39.0" },
