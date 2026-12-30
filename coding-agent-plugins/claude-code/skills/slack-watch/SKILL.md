@@ -102,7 +102,7 @@ A channel watch sees edits and deletions only inside its recheck window (default
 - **`message_edited`**: the answer changed; reread `message.text`.
 - **`message_deleted`**: the message is gone; mention it only if it mattered to the task.
 - **`messages_skipped`**: read the missed messages once: `slack messages list '#channel' --after <oldest_ts> --head <count>` (or the thread with its ts).
-- **`watch_degraded`**: `auth`, tell the user the token was refused; `rate_limited`, nothing to do, the daemon waits for Slack's Retry-After; `error`, nothing to do unless it repeats.
+- **`watch_degraded`**: `auth`, tell the user the token was refused; `rate_limited`, nothing to do, the daemon waits for Slack's Retry-After; `dir_gone`, the session's scratchpad was deleted and the watch goes on: use the event's `dir` and `changelog` from now on, the files written before are gone; `error`, nothing to do unless it repeats.
 - **`watch_ended`**: the reason says why: `archived`, `not_found` (the channel or thread is gone), `no_access` (the token cannot read the channel, such as a bot that is not invited), `until`, `timeout`, `idle`, `session_gone`, or a signal.
 
 ## Stopping
@@ -111,7 +111,7 @@ Stop a watcher by stopping its background task. To change a filter, stop it and 
 
 ## The files
 
-Each channel or thread has one dir under the session scratchpad, `slack-watch/<org>/channels/<C…>` or `slack-watch/<org>/threads/<C…>-<ts>`, with a `README.txt`, `events.jsonl` (every event), `state.json` (the newest snapshot) and `baseline.json` (what the watcher resumes from).
+Each channel or thread has one dir, `<org>/channels/<C…>` or `<org>/threads/<C…>-<ts>`, below `slack-watch/` in the session scratchpad, or below a temp dir of the session when it has no scratchpad, with a `README.txt`, `events.jsonl` (every event), `state.json` (the newest snapshot) and `baseline.json` (what the watcher resumes from).
 
 `slack watch daemon status` shows the daemon's subscriptions, its calls per Slack method and the rate budget; `slack watch daemon logs` its log; `slack watch daemon stop` stops it (running watchers start a new one); it asks for permission, because it interrupts every watch on the machine.
 
